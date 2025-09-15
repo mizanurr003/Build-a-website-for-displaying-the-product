@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleCraft - Premium Fashion & Lifestyle Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#7c3aed'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        .hero-bg {
+            background-image: url('https://readdy.ai/api/search-image?query=modern%20minimalist%20fashion%20lifestyle%20background%20with%20soft%20natural%20lighting%20clean%20white%20space%20elegant%20premium%20shopping%20experience%20contemporary%20design%20aesthetic&width=1920&height=800&seq=hero001&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl font-['Pacifico'] text-primary">StyleCraft</h1>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Collections</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">New Arrivals</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Sale</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                </nav>
+
+                <!-- Search & Cart -->
+                <div class="flex items-center space-x-4">
+                    <div class="relative">
+                        <input type="text" placeholder="Search products..." class="w-64 pl-10 pr-4 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:border-primary">
+                        <div class="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 flex items-center justify-center">
+                            <i class="ri-search-line text-gray-400"></i>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="w-8 h-8 flex items-center justify-center cursor-pointer">
+                            <i class="ri-shopping-cart-line text-gray-700 hover:text-primary transition-colors"></i>
+                        </div>
+                        <span class="absolute -top-2 -right-2 bg-primary text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                    </div>
+                    <div class="w-8 h-8 flex items-center justify-center cursor-pointer">
+                        <i class="ri-user-line text-gray-700 hover:text-primary transition-colors"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg relative min-h-[600px] flex items-center">
+        <div class="absolute inset-0 bg-gradient-to-r from-white/90 to-transparent"></div>
+        <div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-xl">
+                <h2 class="text-5xl font-bold text-gray-900 mb-6">Discover Your Perfect Style</h2>
+                <p class="text-xl text-gray-600 mb-8">Curated collections of premium fashion and lifestyle products designed for the modern individual who values quality and style.</p>
+                <div class="flex space-x-4">
+                    <button class="bg-primary text-white px-8 py-3 !rounded-button hover:bg-blue-700 transition-colors whitespace-nowrap">Shop Now</button>
+                    <button class="border border-gray-300 text-gray-700 px-8 py-3 !rounded-button hover:border-gray-400 transition-colors whitespace-nowrap">View Collections</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">Featured Products</h3>
+                <p class="text-gray-600">Discover our most popular items loved by customers worldwide</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
+                    <div class="aspect-square overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=premium%20minimalist%20white%20cotton%20t-shirt%20on%20clean%20white%20background%20fashion%20photography%20high%20quality%20product%20shot%20elegant%20simple%20design&width=400&height=400&seq=product001&orientation=squarish"
+                            alt="Premium Cotton T-Shirt" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-semibold text-gray-900 mb-2">Premium Cotton T-Shirt</h4>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-yellow-400">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-half-fill"></i>
+                            </div>
+                            <span class="text-sm text-gray-500 ml-2">(124 reviews)</span>
+                        </div>
+                        <p class="text-lg font-bold text-gray-900">$49.99</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
+                    <div class="aspect-square overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=elegant%20leather%20handbag%20premium%20quality%20clean%20white%20background%20luxury%20fashion%20accessory%20minimalist%20design%20sophisticated%20style&width=400&height=400&seq=product002&orientation=squarish"
+                            alt="Leather Handbag" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-semibold text-gray-900 mb-2">Elegant Leather Handbag</h4>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-yellow-400">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                            </div>
+                            <span class="text-sm text-gray-500 ml-2">(89 reviews)</span>
+                        </div>
+                        <p class="text-lg font-bold text-gray-900">$199.99</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
+                    <div class="aspect-square overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=modern%20wireless%20headphones%20premium%20black%20design%20clean%20white%20background%20technology%20product%20photography%20sleek%20minimalist%20style&width=400&height=400&seq=product003&orientation=squarish"
+                            alt="Wireless Headphones" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-semibold text-gray-900 mb-2">Wireless Headphones</h4>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-yellow-400">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-line"></i>
+                            </div>
+                            <span class="text-sm text-gray-500 ml-2">(67 reviews)</span>
+                        </div>
+                        <p class="text-lg font-bold text-gray-900">$159.99</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden hover:shadow-md transition-shadow">
+                    <div class="aspect-square overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=stylish%20sunglasses%20premium%20fashion%20accessory%20clean%20white%20background%20elegant%20design%20modern%20eyewear%20sophisticated%20style&width=400&height=400&seq=product004&orientation=squarish"
+                            alt="Designer Sunglasses" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-semibold text-gray-900 mb-2">Designer Sunglasses</h4>
+                        <div class="flex items-center mb-2">
+                            <div class="flex text-yellow-400">
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-fill"></i>
+                                <i class="ri-star-half-fill"></i>
+                            </div>
+                            <span class="text-sm text-gray-500 ml-2">(156 reviews)</span>
+                        </div>
+                        <p class="text-lg font-bold text-gray-900">$89.99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">Shop by Category</h3>
+                <p class="text-gray-600">Explore our carefully curated collections</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Collection 1 -->
+                <div class="relative overflow-hidden rounded-lg group cursor-pointer">
+                    <img src="https://readdy.ai/api/search-image?query=fashion%20clothing%20collection%20display%20modern%20retail%20store%20clean%20organized%20premium%20garments%20hanging%20elegant%20presentation%20minimalist%20design&width=600&height=400&seq=collection001&orientation=landscape"
+                        alt="Fashion Collection" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <h4 class="text-2xl font-bold mb-2">Fashion</h4>
+                            <p class="text-sm opacity-90">Trendy clothing & accessories</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection 2 -->
+                <div class="relative overflow-hidden rounded-lg group cursor-pointer">
+                    <img src="https://readdy.ai/api/search-image?query=modern%20technology%20gadgets%20electronics%20display%20clean%20white%20background%20premium%20devices%20sleek%20design%20contemporary%20lifestyle%20products&width=600&height=400&seq=collection002&orientation=landscape"
+                        alt="Tech Collection" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <h4 class="text-2xl font-bold mb-2">Technology</h4>
+                            <p class="text-sm opacity-90">Latest gadgets & electronics</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection 3 -->
+                <div class="relative overflow-hidden rounded-lg group cursor-pointer">
+                    <img src="https://readdy.ai/api/search-image?query=home%20lifestyle%20products%20modern%20interior%20design%20accessories%20clean%20minimal%20aesthetic%20premium%20quality%20living%20space%20decoration%20contemporary%20style&width=600&height=400&seq=collection003&orientation=landscape"
+                        alt="Lifestyle Collection" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <h4 class="text-2xl font-bold mb-2">Lifestyle</h4>
+                            <p class="text-sm opacity-90">Home & living essentials</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail Modal (Hidden by default) -->
+    <div id="productModal" class="fixed inset-0 bg-black/50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 class="text-2xl font-bold">Premium Cotton T-Shirt</h3>
+                        <button id="closeModal" class="w-8 h-8 flex items-center justify-center text-gray-400 hover:text-gray-600">
+                            <i class="ri-close-line"></i>
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <!-- Product Images -->
+                        <div>
+                            <img src="https://readdy.ai/api/search-image?query=premium%20minimalist%20white%20cotton%20t-shirt%20on%20clean%20white%20background%20fashion%20photography%20high%20quality%20product%20shot%20elegant%20simple%20design&width=500&height=500&seq=productdetail001&orientation=squarish"
+                                alt="Product Image" class="w-full rounded-lg mb-4">
+                        </div>
+
+                        <!-- Product Info -->
+                        <div>
+                            <div class="flex items-center mb-4">
+                                <div class="flex text-yellow-400 mr-2">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-half-fill"></i>
+                                </div>
+                                <span class="text-gray-600">4.5 (124 reviews)</span>
+                            </div>
+
+                            <p class="text-3xl font-bold text-gray-900 mb-6">$49.99</p>
+
+                            <div class="mb-6">
+                                <h4 class="font-semibold mb-2">Size</h4>
+                                <div class="flex space-x-2">
+                                    <button class="px-4 py-2 border border-gray-300 rounded !rounded-button hover:border-primary">S</button>
+                                    <button class="px-4 py-2 border border-gray-300 rounded !rounded-button hover:border-primary">M</button>
+                                    <button class="px-4 py-2 border border-gray-300 rounded !rounded-button hover:border-primary">L</button>
+                                    <button class="px-4 py-2 border border-gray-300 rounded !rounded-button hover:border-primary">XL</button>
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <h4 class="font-semibold mb-2">Quantity</h4>
+                                <div class="flex items-center space-x-3">
+                                    <button class="w-10 h-10 border border-gray-300 rounded !rounded-button flex items-center justify-center hover:border-primary">
+                                        <i class="ri-subtract-line"></i>
+                                    </button>
+                                    <span class="text-lg font-semibold">1</span>
+                                    <button class="w-10 h-10 border border-gray-300 rounded !rounded-button flex items-center justify-center hover:border-primary">
+                                        <i class="ri-add-line"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <button class="w-full bg-primary text-white py-3 !rounded-button hover:bg-blue-700 transition-colors mb-4 whitespace-nowrap">Add to Cart</button>
+
+                            <div class="border-t pt-6">
+                                <h4 class="font-semibold mb-3">Product Description</h4>
+                                <p class="text-gray-600 leading-relaxed">Made from 100% premium organic cotton, this t-shirt offers unmatched comfort and durability. The minimalist design makes it perfect for both casual and semi-formal occasions.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reviews Section -->
+                    <div class="mt-8 border-t pt-8">
+                        <div class="flex justify-between items-center mb-6">
+                            <h4 class="text-xl font-bold">Customer Reviews</h4>
+                            <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-700 transition-colors whitespace-nowrap">Write Review</button>
+                        </div>
+
+                        <!-- Review Summary -->
+                        <div class="bg-gray-50 rounded-lg p-6 mb-6">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <div class="flex items-center mb-2">
+                                        <span class="text-3xl font-bold mr-2">4.5</span>
+                                        <div class="flex text-yellow-400">
+                                            <i class="ri-star-fill"></i>
+                                            <i class="ri-star-fill"></i>
+                                            <i class="ri-star-fill"></i>
+                                            <i class="ri-star-fill"></i>
+                                            <i class="ri-star-half-fill"></i>
+                                        </div>
+                                    </div>
+                                    <p class="text-gray-600">Based on 124 reviews</p>
+                                </div>
+                                <div class="space-y-1">
+                                    <div class="flex items-center text-sm">
+                                        <span class="w-8">5★</span>
+                                        <div class="w-32 bg-gray-200 rounded-full h-2 mx-2">
+                                            <div class="bg-yellow-400 h-2 rounded-full" style="width: 70%"></div>
+                                        </div>
+                                        <span class="text-gray-600">87</span>
+                                    </div>
+                                    <div class="flex items-center text-sm">
+                                        <span class="w-8">4★</span>
+                                        <div class="w-32 bg-gray-200 rounded-full h-2 mx-2">
+                                            <div class="bg-yellow-400 h-2 rounded-full" style="width: 20%"></div>
+                                        </div>
+                                        <span class="text-gray-600">25</span>
+                                    </div>
+                                    <div class="flex items-center text-sm">
+                                        <span class="w-8">3★</span>
+                                        <div class="w-32 bg-gray-200 rounded-full h-2 mx-2">
+                                            <div class="bg-yellow-400 h-2 rounded-full" style="width: 8%"></div>
+                                        </div>
+                                        <span class="text-gray-600">10</span>
+                                    </div>
+                                    <div class="flex items-center text-sm">
+                                        <span class="w-8">2★</span>
+                                        <div class="w-32 bg-gray-200 rounded-full h-2 mx-2">
+                                            <div class="bg-yellow-400 h-2 rounded-full" style="width: 1%"></div>
+                                        </div>
+                                        <span class="text-gray-600">1</span>
+                                    </div>
+                                    <div class="flex items-center text-sm">
+                                        <span class="w-8">1★</span>
+                                        <div class="w-32 bg-gray-200 rounded-full h-2 mx-2">
+                                            <div class="bg-yellow-400 h-2 rounded-full" style="width: 1%"></div>
+                                        </div>
+                                        <span class="text-gray-600">1</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Individual Reviews -->
+                        <div class="space-y-6">
+                            <div class="border-b pb-6">
+                                <div class="flex items-center justify-between mb-3">
+                                    <div class="flex items-center">
+                                        <div class="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center mr-3">
+                                            <span class="text-sm font-semibold">JD</span>
+                                        </div>
+                                        <div>
+                                            <p class="font-semibold">Jessica Davis</p>
+                                            <div class="flex text-yellow-400 text-sm">
+                                                <i class="ri-star-fill"></i>
+                                                <i class="ri-star-fill"></i>
+                                                <i class="ri-star-fill"></i>
+                                                <i class="ri-star-fill"></i>
+                                                <i class="ri-star-fill"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right">
+                                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full">Verified Purchase</span>
+                                        <p class="text-sm text-gray-500 mt-1">March 15, 2024</p>
+                                    </div>
+                                </div>
+                                <h5 class="font-semibold mb-2">Perfect fit and amazing quality!</h5>
+                                <p class="text-gray-600">This t-shirt exceeded my expectations. The fabric is incredibly soft and the fit is perfect. I've washed it multiple times and it still looks brand new. Definitely ordering more colors!</p>
+                            </div>
+
+                            <div class="border-b pb-6">
+                                <div class="flex items-center justify-between mb-3">
+                                    <div class="flex items-center">
+                                        <div class="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center mr-3">
+                                            <span class="text-sm font-semibold">MR</span>
+                                        </div>
+                                        <div>
+                                            <p class="font-semibold">Michael Rodriguez</p>
+                                            <div class="flex text-yellow-400 text-sm">
+                                                <i class="ri-star-fill"></i>
+                                                <i class="ri-star-fill"></i>
+                                                <i class="ri-star-fill"></i>
+                                                <i class="ri-star-fill"></i>
+                                                <i class="ri-star-line"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right">
+                                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full">Verified Purchase</span>
+                                        <p class="text-sm text-gray-500 mt-1">March 10, 2024</p>
+                                    </div>
+                                </div>
+                                <h5 class="font-semibold mb-2">Great value for money</h5>
+                                <p class="text-gray-600">Really happy with this purchase. The quality is excellent for the price point. Only minor issue is that it runs slightly small, so I'd recommend sizing up.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl font-bold text-white mb-4">Stay Updated</h3>
+            <p class="text-blue-100 mb-8">Subscribe to our newsletter for exclusive offers and new arrivals</p>
+            <div class="max-w-md mx-auto flex gap-3">
+                <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 rounded-lg text-gray-900 focus:outline-none">
+                <button class="bg-white text-primary px-8 py-3 !rounded-button hover:bg-gray-100 transition-colors whitespace-nowrap">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-xl font-['Pacifico'] mb-4">StyleCraft</h4>
+                    <p class="text-gray-300 mb-4">Premium fashion and lifestyle products for the modern individual.</p>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-facebook-fill text-gray-400 hover:text-white cursor-pointer"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-twitter-fill text-gray-400 hover:text-white cursor-pointer"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-instagram-fill text-gray-400 hover:text-white cursor-pointer"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h5 class="font-semibold mb-4">Quick Links</h5>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Size Guide</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Returns</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-semibold mb-4">Customer Service</h5>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-white transition-colors">Shipping Info</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Track Order</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Support</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-semibold mb-4">Payment Methods</h5>
+                    <div class="flex space-x-3">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-visa-fill text-gray-400"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-mastercard-fill text-gray-400"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-paypal-fill text-gray-400"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-apple-fill text-gray-400"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 StyleCraft. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="productModal">
+        document.addEventListener('DOMContentLoaded', function() {
+            const productCards = document.querySelectorAll('.bg-white.rounded-lg.shadow-sm');
+            const modal = document.getElementById('productModal');
+            const closeModal = document.getElementById('closeModal');
+
+            productCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    modal.classList.remove('hidden');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+
+            closeModal.addEventListener('click', function() {
+                modal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            });
+
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    modal.classList.add('hidden');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        });
+    </script>
+
+    <script id="quantityControls">
+        document.addEventListener('DOMContentLoaded', function() {
+            const decreaseBtn = document.querySelector('.ri-subtract-line').parentElement;
+            const increaseBtn = document.querySelector('.ri-add-line').parentElement;
+            const quantitySpan = document.querySelector('.text-lg.font-semibold');
+
+            let quantity = 1;
+
+            decreaseBtn.addEventListener('click', function() {
+                if (quantity > 1) {
+                    quantity--;
+                    quantitySpan.textContent = quantity;
+                }
+            });
+
+            increaseBtn.addEventListener('click', function() {
+                quantity++;
+                quantitySpan.textContent = quantity;
+            });
+        });
+    </script>
+
+    <script id="sizeSelection">
+        document.addEventListener('DOMContentLoaded', function() {
+            const sizeButtons = document.querySelectorAll('[class*="px-4 py-2 border"]');
+
+            sizeButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    sizeButtons.forEach(btn => {
+                        btn.classList.remove('border-primary', 'bg-primary', 'text-white');
+                        btn.classList.add('border-gray-300', 'text-gray-700');
+                    });
+
+                    this.classList.remove('border-gray-300', 'text-gray-700');
+                    this.classList.add('border-primary', 'bg-primary', 'text-white');
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
